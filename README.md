@@ -1,16 +1,16 @@
-## Hi there 👋
+# Praefectus
 
-<!--
-**Praefectus-mc/Praefectus-mc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Modded Minecraft · Technical tutorials · Automation**
 
-Here are some ideas to get you started:
+I play modded Minecraft to explore systems, experiment with new ideas, and understand how things work. I create survival series and practical tutorials, with a particular interest in complex automation and making technical concepts easier to understand.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Here on GitHub
+
+This is where I share resources and projects that complement my videos, including automation examples, configurations, and Minecraft-related tools as they become available.
+
+### Watch on YouTube
+
+- [Praefectus](https://www.youtube.com/@Praefectus_mc) | modded survival, experiments, and tutorials
+- [Applied Energistics 2: Starter Storage](https://youtu.be/EkxhV7pJhBs) | a practical introduction to AE2
+
+If a published project has an issue or you have a suggestion, feel free to use its GitHub Issues page.
